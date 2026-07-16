@@ -1,0 +1,12 @@
+customer_id,customer_name,email,age,salary,purchase_amount,purchase_date,department,annual_purchase
+1001,John Doe,john@email.com,28,50000.0,1000.0,2024-01-15,Sales,12000.0
+1002,Jane Smith,jane@email.com,35,65000.0,1500.0,2024-01-20,Marketing,18000.0
+1003,Bob Johnson,bob@email.com,42,75000.0,2000.0,2024-01-22,IT,24000.0
+1004,Unknown,david@email.com,31,60000.0,1468.1818181818182,2024-01-25,Sales,17618.18181818182
+1005,Alice Brown,not_provided@email.com,26,55000.0,1200.0,2024-02-01,HR,14400.0
+1006,Charlie Davis,charlie@email,33,70000.0,1800.0,2024-02-05,IT,21600.0
+1007,Eva Wilson,eva@email.com,38,62500.0,1600.0,2024-02-10,Sales,19200.0
+1008,Frank Miller,frank@email.com,45,80000.0,2200.0,2024-02-15,Marketing,26400.0
+1009,Grace Lee,grace@email.com,29,52000.0,950.0,2024-01-15,HR,11400.0
+1010,Henry Taylor,henry@email.com,33,68000.0,1100.0,2024-02-28,IT,13200.0
+1011,Ivy Chen,ivy@email.com,27,58000.0,1300.0,2024-03-05,Sales,15600.0
